@@ -1,0 +1,29 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+:root{
+    --maincolor: rgb(11, 19, 43);
+    --secondcolor: rgb(28, 37, 65);
+    --textcolor: rgb(58, 80, 107);
+    --hovercolor: rgb(91, 192, 190);
+}
+div{
+    width: 100%;
+    height: 100vh;
+    background-color: var(--maincolor);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+h1{
+    font-size: 3rem;
+    font-family: "Shantell Sans", cursive;
+    color: var(--hovercolor);
+}
+i{
+    margin-left: 10px;
+    font-size: 3rem;
+    color: var(--hovercolor);
+}

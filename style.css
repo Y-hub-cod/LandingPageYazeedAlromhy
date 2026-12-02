@@ -1,0 +1,40 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+:root{
+    --maincolor: rgb(11, 19, 43);
+    --secondcolor: rgb(28, 37, 65);
+    --textcolor: rgb(58, 80, 107);
+    --hovercolor: rgb(91, 192, 190);
+}
+div{
+    width: 100%;
+    height: 100vh;
+    background-color: var(--maincolor);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+a{
+    padding: 10px 20px;
+    font-size: 1.5rem;
+    font-family: "Shantell Sans", cursive;
+    font-weight: 600;
+    color: var(--maincolor);
+    text-decoration: none;
+    background-color: var(--textcolor);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.5s ease-in-out;
+    margin: 20px;
+}
+a:hover{
+    background-color: var(--secondcolor);
+    font-weight: 700;
+    color: var(--textcolor);
+    transform: scale(1.2);
+    box-shadow: 0 0 10px var(--hovercolor);
+}
